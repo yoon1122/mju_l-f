@@ -1,0 +1,6 @@
+{
+  "name": "명지대 분실물",
+  "description": "명지대학교 캠퍼스 어디서든 잃어버린 물건을 1분 만에 등록하고 건물·카테고리별로 바로 찾는 초간편 분실물 통합 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
